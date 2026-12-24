@@ -1,6 +1,6 @@
 # Proxmox LXC Media Updater
 
-[![ShellCheck](https://github.com/CGlaves/proxmox-lxc-updater/blob/main/.github/workflows/lint.yml/badge.svg?branch=main)](hhttps://github.com/CGlaves/proxmox-lxc-updater/blob/main/.github/workflows/lint.yml)
+[![ShellCheck](https://github.com/CGlaves/proxmox-lxc-updater/actions/workflows/lint.yml/badge.svg?branch=main)](hhttps://github.com/CGlaves/proxmox-lxc-updater/actions/workflows/lint.yml)
 
 A lightweight, staged Bash updater run as `root` on a **Proxmox VE** host shell to update Debian LXC containers in dependency order using `pct exec`.
 
