@@ -1,0 +1,34 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Local environment & secret overrides (never commit credentials or webhooks)
+.env
+.env.*
+*.local
+*.env.sh
+
+# Local logs, run artifacts, and test outputs
+logs/
+log/
+*.log
+/var/log/lxc-updates/
+latest
+
+# Temporary files & archives
+*.tmp
+*.bak
+*.orig
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Optional local config overrides (if you split out a local target list later)
+config/targets.local.conf
