@@ -22,7 +22,7 @@ A lightweight, staged Bash updater run as `root` on a **Proxmox VE** host shell 
 ## Quick Start
 
 ```bash
-git clone https://github.com/<your-org>/proxmox-lxc-updater.git
+git clone https://github.com/CGlaves/proxmox-lxc-updater.git
 cd proxmox-lxc-updater
 install -m 0755 scripts/update-media-lxcs.sh /usr/local/bin/update-media-lxcs.sh
 ln -sf /usr/local/bin/update-media-lxcs.sh /root/upgrade_lxcs
